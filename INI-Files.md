@@ -35,4 +35,4 @@ To add the ability to read INI files to your project, include a reference to the
 
 ## Samples
 
-See additional sample code running in [/samples/sample-ini](../../tree/master/samples/sample-ini) 
+See additional sample code running in [/samples/sample-ini](../tree/master/samples/sample-ini) 
